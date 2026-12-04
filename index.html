@@ -1714,7 +1714,25 @@
                 toast.style.opacity = '0';
                 setTimeout(() => toast.remove(), 300);
             }, 3200);
-        }
+        }<div class="admin-panel" style="background: #0A0A0A; border: 1px solid #333; padding: 20px; border-radius: 12px; margin: 20px 0; color: #fff;">
+    <h3>Quick Parcel & Partner Admin</h3>
+    <form id="quickAdminForm">
+        <div style="margin-bottom: 12px;">
+            <label style="display: block; font-size: 12px; color: #888; margin-bottom: 4px;">Partner Name</label>
+            <input type="text" id="adminPartnerName" placeholder="e.g. MK Creation" required style="width: 100%; padding: 10px; background: #111; border: 1px solid #441010; color: #fff; border-radius: 6px;">
+        </div>
+        <div style="margin-bottom: 12px;">
+            <label style="display: block; font-size: 12px; color: #888; margin-bottom: 4px;">Parcel Tracking ID / Details</label>
+            <input type="text" id="adminParcelId" placeholder="e.g. MK-2026-9999" required style="width: 100%; padding: 10px; background: #111; border: 1px solid #441010; color: #fff; border-radius: 6px;">
+        </div>
+        <div style="margin-bottom: 12px;">
+            <label style="display: block; font-size: 12px; color: #888; margin-bottom: 4px;">Amount (Rs)</label>
+            <input type="number" id="adminAmount" placeholder="e.g. 500" required style="width: 100%; padding: 10px; background: #111; border: 1px solid #441010; color: #fff; border-radius: 6px;">
+        </div>
+        <button type="submit" style="width: 100%; padding: 12px; background: #990000; color: #fff; border: none; border-radius: 6px; font-weight: bold; cursor: pointer;">Save Parcel to Storage</button>
+    </form>
+</div>
+
     </script>
 </body>
 </html>
